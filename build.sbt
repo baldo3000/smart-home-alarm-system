@@ -8,6 +8,7 @@ lazy val root = rootProject
     libraryDependencies ++= Seq(
       "org.scalatest" %% "scalatest" % "3.2.20" % Test,
       "org.apache.pekko" %% "pekko-actor-typed" % pekkoVersion,
-      "org.apache.pekko" %% "pekko-actor-testkit-typed" % pekkoVersion % Test
+      "org.apache.pekko" %% "pekko-actor-testkit-typed" % pekkoVersion % Test,
+      "ch.qos.logback" % "logback-classic" % "1.5.38"
     )
   )
